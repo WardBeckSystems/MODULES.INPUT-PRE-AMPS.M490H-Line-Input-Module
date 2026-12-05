@@ -42,7 +42,7 @@
   }
  ],
  "sources": [
-  "Engineering/RTO-144/M490H/M490H.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490H-Line-Input-Module/PINOUTS/M490H.rto144.json",
   "Modules/INPUT-PRE-AMPS/M490H/MANUALS/1978 - M490H - Line Input Module (2).pdf",
   "Modules/INPUT-PRE-AMPS/M490H/MANUALS/20130725 - WBS M490H MODS.jpg",
   "Modules/INPUT-PRE-AMPS/M490H/SCHEMATICS/1978 - M490H - 490-02-009 - CAST COMPONENT DESIGNATIONS CRIC.jpg",
@@ -171,6 +171,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M490H/M490H.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490H-Line-Input-Module/PINOUTS/M490H.rto144.json"
  }
 }

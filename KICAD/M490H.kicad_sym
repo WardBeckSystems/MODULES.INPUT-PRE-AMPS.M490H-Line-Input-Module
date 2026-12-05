@@ -9,7 +9,7 @@
     (property "Manufacturer" "Ward-Beck Systems Ltd." (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "Category" "INPUT-PRE-AMPS" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (property "Connector" "RTO-144" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
-    (property "Synthesized" "synthesized by tools/symbol_synth.py (WBSps.ca) from this repository's RTO.json (tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M490H/M490H.rto144.json)" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Synthesized" "synthesized by tools/symbol_synth.py (WBSps.ca) from this repository's RTO.json (tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490H-Line-Input-Module/PINOUTS/M490H.rto144.json)" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
     (symbol "M490H_0_1"
       (rectangle (start -20.32 25.40) (end 20.32 -25.40) (stroke (width 0.254) (type default) (color 46 107 52 1)) (fill (type color) (color 230 242 230 1)))
     )
