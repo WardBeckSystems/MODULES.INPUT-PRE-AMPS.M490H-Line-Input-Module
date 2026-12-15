@@ -15,8 +15,8 @@ You're looking at a restored and modified pair of WBS M490H modules. The mods in
 Shipping charge is an estimate. If shipping is less than that I'll reimburse the difference after unit is delivered and you're happy with them..
 I will wire these 220V at no extra charge for international buyers. Please contact me for shipping information. &nbsp;
 
-![M490H - Line Input Module - 65676090 - 01.jpg](<M490H - Line Input Module - 65676090 - 01.jpg>)
-![M490H - Line Input Module - 65676090 - 02.jpg](<M490H - Line Input Module - 65676090 - 02.jpg>)
-![M490H - Line Input Module - 65676090 - 03.jpg](<M490H - Line Input Module - 65676090 - 03.jpg>)
-![M490H - Line Input Module - 65676090 - 04.jpg](<M490H - Line Input Module - 65676090 - 04.jpg>)
-![M490H - Line Input Module - 65676090 - 05.jpg](<M490H - Line Input Module - 65676090 - 05.jpg>)
+![M490H - Line Input Module - 65676090 - 01.jpg](<65676090 - 01.jpg>)
+![M490H - Line Input Module - 65676090 - 02.jpg](<65676090 - 02.jpg>)
+![M490H - Line Input Module - 65676090 - 03.jpg](<65676090 - 03.jpg>)
+![M490H - Line Input Module - 65676090 - 04.jpg](<65676090 - 04.jpg>)
+![M490H - Line Input Module - 65676090 - 05.jpg](<65676090 - 05.jpg>)
